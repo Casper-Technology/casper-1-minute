@@ -1,0 +1,43 @@
+Casper 1 Minute - Proprietary License
+
+Copyright (c) 2026 Casper Technology (Casper Teknoloji)
+https://casper-technology.vercel.app/
+All rights reserved.
+
+This software, including its source code, compiled program, application
+package (APK), interface, mascot, artwork, text and documentation (together,
+the "Software"), is the property of Casper Technology and is protected by
+copyright law and international treaties.
+
+You may download and install the official Casper 1 Minute application package
+published by Casper Technology and use it for your own personal or internal
+business purposes.
+
+Without the prior written permission of Casper Technology you may NOT:
+
+  1. copy, publish, distribute, sell, rent, lend or sublicense the Software
+     or any part of it;
+  2. modify the Software, translate it or create derivative works from it;
+  3. reverse engineer, decompile or disassemble the Software, except to the
+     extent the applicable law expressly permits it despite this restriction;
+  4. use the Software's source code, or any part of it, in another product;
+  5. remove or change any copyright notice, license text or trademark in the
+     Software;
+  6. use the name "Casper 1 Minute", its mascot or Casper Technology's names
+     and logos to promote another product.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+CASPER TECHNOLOGY BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Permission requests: https://casper-technology.vercel.app/
+
+-------------------------------------------------------------------------------
+Third-party components
+
+The Software contains open-source components that belong to their own authors
+and keep their own licenses, listed in THIRD_PARTY_NOTICES.md. The terms above
+do not apply to those components and do not limit any right their licenses
+give you.
